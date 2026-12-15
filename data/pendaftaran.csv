@@ -1,0 +1,4 @@
+id_pendaftaran,id_peserta,id_kelas,tanggal_daftar,status
+D001,P002,K001,2026-12-15,Diterima
+D002,P003,K001,2026-12-15,Diterima
+D003,P004,K001,2026-12-15,Diterima

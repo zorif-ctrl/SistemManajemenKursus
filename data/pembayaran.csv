@@ -1,0 +1,4 @@
+id_pembayaran,id_pendaftaran,jumlah,tanggal_bayar,status
+BY001,D001,100.0,2026-12-15,Lunas
+BY002,D002,100.0,2026-12-15,Lunas
+BY003,D003,100.0,2026-12-15,Lunas
